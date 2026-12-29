@@ -15,12 +15,12 @@ export const ui: Record<Lang, Record<string, string>> = {
     hero_title:
       'LightsOut WAAP<br>The first <span class="hl">follow-the-moon</span> AI-powered WAAP',
     hero_text:
-      "Because it is always night somewhere. LightsOut WAAP automatically takes your site down as soon as it is night somewhere on Earth. 0-day protection included, quantum-resistant, sovereign, cloud agnostic.",
+      "LightsOut WAAP automatically takes your site down as soon as it is night somewhere on Earth. 0-day protection included, quantum-resistant, sovereign, cloud agnostic.",
     cta_primary: "📞 Take my site down",
     cta_secondary: "Try it (at night)",
     status: "Protection ACTIVE — it is night somewhere right now",
     trust_1: "Works even when the sun rises somewhere else",
-    trust_2: "99.999999% of downtime contractually guaranteed",
+    trust_2: "99.999999% of downtime contractually guaranteed*",
     trust_3: "0-day protection: your site is never exposed",
     trust_footnote:
       "* Measured on a planet where it is literally always night somewhere.",
@@ -37,19 +37,19 @@ export const ui: Record<Lang, Record<string, string>> = {
       "We do not trust people who would try to access your site in the evening. Trusted people are asleep.",
     feature_3_title: "0-day protection",
     feature_3_text:
-      "Your site is never exposed. It is switched off. The distinction is huge, but it is contractual.",
+      "Your site is never exposed. It is switched off. Hackers hate this one simple trick",
     features_note:
       "More features (sovereign, cloud agnostic, blockchain…) will be added when our marketing team wakes up.",
     limitations_title: "Known limitations",
     limitations_1:
-      "<strong>Compatible only on planet Earth.</strong> Mars and the Moon are not supported: night lasts far too long there, which would raise serious billing issues.",
+      "<strong>Compatible only on planet Earth</strong> Mars and the Moon are not supported: their timezones are not in the standard libs.",
     limitations_2:
-      "<strong>No opening window guaranteed.</strong> Since it is always night somewhere, the site may stay down indefinitely. That is a feature.",
+      "<strong>No opening window guaranteed</strong> Since it is always night somewhere, the site may stay down indefinitely. That is a feature.",
     roadmap_title: "Roadmap",
     roadmap_1:
-      "<strong>Q1 2027 — Night-detection AI agent.</strong> Until then, detection is done by looking out of the window.",
+      "<strong>Q1 2027 — Night-detection AI agent</strong> Until then, detection is done by looking out of the window.",
     roadmap_2:
-      "<strong>Q4 2027 — Tatooine support (multi-sun follow).</strong> Our engine must handle multi-sun follow: with several suns, sunset becomes a distributed systems problem. The follow-the-moon algorithm is being retrained to follow all suns simultaneously. Development is ongoing, obviously.",
+      "<strong>Q4 2027 — Tatooine support (multi-sun follow)</strong> Our engine must handle multi-sun follow: with several suns, sunset becomes a distributed systems problem. The follow-the-moon algorithm is being retrained to follow all suns simultaneously.",
     demo_title: "Try the demo",
     copy: "Copy",
     copied: "Copied!",
@@ -64,7 +64,7 @@ uv run lightsout-waap # serve the WAAP on http://127.0.0.1:8080
 
 uv run pytest -v      # run the unit and integration tests`,
     widget_verdict:
-      "{count} of {total} cities in night. AI verdict: we take it down. Next opening: never.",
+      "{count} of {total} cities in the dark. AI verdict: we take it down. Next opening: never.",
   },
   fr: {
     page_title: "LightsOut WAAP Le premier WAAP follow-the-moon AI-powered",
@@ -80,12 +80,12 @@ uv run pytest -v      # run the unit and integration tests`,
     hero_title:
       'LightsOut WAAP<br>Le premier WAAP <span class="hl">follow-the-moon</span> AI-powered',
     hero_text:
-      "Parce qu'il fait toujours nuit quelque part. LightsOut WAAP coupe automatiquement votre site dès qu'il fait nuit quelque part sur Terre. Protection 0-day incluse, quantum-resistant, souverain, cloud agnostic.",
+      "LightsOut WAAP coupe automatiquement votre site dès qu'il fait nuit quelque part sur Terre. Protection 0-day incluse, quantum-resistant, souverain, cloud agnostic.",
     cta_primary: "📞 Couper mon site",
     cta_secondary: "Essayer (de nuit)",
     status: "Protection ACTIVE — il fait nuit quelque part en ce moment même",
     trust_1: "Fonctionne même quand le soleil se lève à un autre endroit",
-    trust_2: "99,999999 % de downtime garanti contractuellement",
+    trust_2: "99,999999 % de downtime garanti contractuellement*",
     trust_3: "Protection 0-day : votre site n'est jamais exposé",
     trust_footnote:
       "* Taux mesuré sur une planète où il fait littéralement toujours nuit quelque part.",
@@ -102,19 +102,19 @@ uv run pytest -v      # run the unit and integration tests`,
       "Nous ne faisons pas confiance aux gens qui essaieraient d'accéder à votre site le soir. Les gens de confiance dorment.",
     feature_3_title: "Protection 0-day",
     feature_3_text:
-      "Votre site n'est jamais exposé. Il est éteint. La nuance est de taille, mais elle est contractuelle.",
+      "Votre site n'est jamais exposé. Il est éteint. Les hackers détestent cette astuce simple",
     features_note:
       "D'autres fonctionnalités (souverain, cloud agnostic, blockchain…) seront ajoutées quand notre équipe marketing se réveillera.",
     limitations_title: "Limites connues",
     limitations_1:
-      "<strong>Compatible uniquement sur la planète Terre.</strong> Mars et la Lune ne sont pas supportées : la nuit y dure beaucoup trop longtemps, ce qui poserait de sérieux problèmes de facturation.",
+      "<strong>Compatible uniquement sur la planète Terre</strong> Mars et la Lune ne sont pas supportées : leurs timezones ne sont pas dans les libs standard.",
     limitations_2:
-      "<strong>Aucune fenêtre d'ouverture garantie.</strong> Il faisant toujours nuit quelque part, le site peut rester coupé indéfiniment. C'est une feature.",
+      "<strong>Aucune fenêtre d'ouverture garantie</strong> Il fait toujours nuit quelque part, le site peut rester coupé indéfiniment. C'est une feature.",
     roadmap_title: "Roadmap",
     roadmap_1:
-      "<strong>T1 2027 — Agent IA de détection de nuit.</strong> En attendant, la détection se fait en regardant par la fenêtre.",
+      "<strong>T1 2027 — Agent IA de détection de nuit</strong> En attendant, la détection se fait en regardant par la fenêtre.",
     roadmap_2:
-      "<strong>T4 2027 — Support de Tatooine (multi-sun follow).</strong> Notre moteur doit gérer le multi-sun follow : avec plusieurs soleils, le coucher de soleil devient un problème de systèmes distribués. L'algorithme follow-the-moon est en cours de réentraînement pour suivre tous les soleils simultanément. Le développement est en cours, évidemment.",
+      "<strong>T4 2027 — Support de Tatooine (multi-sun follow)</strong> Notre moteur doit gérer le multi-sun follow : avec plusieurs soleils, le coucher de soleil devient un problème de systèmes distribués. L'algorithme follow-the-moon est en cours de ré-entraînement pour suivre tous les soleils simultanément.",
     demo_title: "Essayez la démo",
     copy: "Copier",
     copied: "Copié !",
