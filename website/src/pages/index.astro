@@ -1,0 +1,31 @@
+---
+// Root entry: send each visitor to their preferred locale.
+// The build is fully static, so there is no server to read the
+// Accept-Language header: detection runs client-side on navigator.languages.
+// Locale routing itself is file-based (pages/en, pages/fr).
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>LightsOut WAAP</title>
+    <script is:inline>
+      const SUPPORTED = ["en", "fr"];
+      const DEFAULT_LOCALE = "en";
+      const preferred = (navigator.languages || [navigator.language || DEFAULT_LOCALE])
+        .map((tag) => tag.toLowerCase().split("-")[0])
+        .find((code) => SUPPORTED.includes(code));
+      location.replace("/" + (preferred || DEFAULT_LOCALE) + "/");
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0;url=/en/" />
+    </noscript>
+  </head>
+  <body>
+    <p><a href="/en/">EN</a> · <a href="/fr/">FR</a></p>
+  </body>
+</html>

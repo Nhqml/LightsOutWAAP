@@ -1,0 +1,14 @@
+# LightsOut WAAP — static proxy configuration.
+
+[listen]
+host = "127.0.0.1"
+port = 8080
+
+[upstream]
+# Your real site. Only contacted when protection is disabled.
+url = "http://127.0.0.1:9000"
+
+[protection]
+# true: the engine answers every request, the upstream is never contacted.
+# false: the proxy really forwards requests to the upstream, this is really insecure.
+enabled = true

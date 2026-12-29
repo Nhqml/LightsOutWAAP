@@ -1,0 +1,17 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section class="hero">
+  <div class="badge">{t.badge}</div>
+  <h1 set:html={t.hero_title}></h1>
+  <p>{t.hero_text}</p>
+  <div class="cta">
+    <button class="btn btn-primary" type="button">{t.cta_primary}</button>
+    <a class="btn" href="#demo">{t.cta_secondary}</a>
+  </div>
+  <div class="status"><span class="dot"></span> {t.status}</div>
+</section>

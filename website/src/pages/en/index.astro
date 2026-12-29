@@ -1,0 +1,23 @@
+---
+import Base from "../../layouts/Base.astro";
+import Hero from "../../components/Hero.astro";
+import Trust from "../../components/Trust.astro";
+import LiveStatus from "../../components/LiveStatus.astro";
+import Features from "../../components/Features.astro";
+import Limitations from "../../components/Limitations.astro";
+import Roadmap from "../../components/Roadmap.astro";
+import Demo from "../../components/Demo.astro";
+import { ui } from "../../i18n/ui";
+
+const t = ui.en;
+---
+
+<Base lang="en" title={t.page_title}>
+  <Hero t={t} />
+  <Trust t={t} />
+  <LiveStatus t={t} />
+  <Features t={t} />
+  <Limitations t={t} />
+  <Roadmap t={t} />
+  <Demo t={t} />
+</Base>

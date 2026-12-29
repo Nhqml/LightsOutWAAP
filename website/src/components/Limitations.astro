@@ -1,0 +1,14 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section id="limitations">
+  <h2><span class="moon">⚠️</span> {t.limitations_title}</h2>
+  <ul class="limitations">
+    <li set:html={t.limitations_1}></li>
+    <li set:html={t.limitations_2}></li>
+  </ul>
+</section>

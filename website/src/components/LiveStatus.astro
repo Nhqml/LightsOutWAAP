@@ -1,0 +1,13 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section class="panel">
+  <h2><span class="moon">🌙</span> {t.live_title}</h2>
+  <p style="color:var(--muted)" set:html={t.live_intro}></p>
+  <ul id="night-list"><li>{t.live_loading}</li></ul>
+  <p class="small" id="verdict"></p>
+</section>

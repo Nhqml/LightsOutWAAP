@@ -1,0 +1,25 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section id="features">
+  <h2><span class="moon">✨</span> {t.features_title}</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>{t.feature_1_title}</h3>
+      <p>{t.feature_1_text}</p>
+    </div>
+    <div class="card">
+      <h3>{t.feature_2_title}</h3>
+      <p>{t.feature_2_text}</p>
+    </div>
+    <div class="card">
+      <h3>{t.feature_3_title}</h3>
+      <p>{t.feature_3_text}</p>
+    </div>
+  </div>
+  <p class="small">{t.features_note}</p>
+</section>

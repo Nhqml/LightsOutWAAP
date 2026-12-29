@@ -1,0 +1,14 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section id="roadmap">
+  <h2><span class="moon">🗺️</span> {t.roadmap_title}</h2>
+  <ul class="limitations">
+    <li set:html={t.roadmap_1}></li>
+    <li set:html={t.roadmap_2}></li>
+  </ul>
+</section>

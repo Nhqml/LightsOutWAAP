@@ -1,0 +1,4 @@
+# Tool versions. Python environment lives in pyproject.toml (uv).
+[tools]
+uv = "latest"
+node = "lts"
