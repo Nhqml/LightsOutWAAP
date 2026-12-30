@@ -24,6 +24,9 @@ export const ui: Record<Lang, Record<string, string>> = {
     trust_3: "0-day protection: your site is never exposed",
     trust_footnote:
       "* Measured on a planet where it is literally always night somewhere.",
+    greenit_title: "Green IT Label",
+    greenit_text:
+      "Since no traffic is ever transmitted to your origin server, it means less bandwidth, less processing — and therefore better for the planet. The greenest byte is the one never sent.",
     live_title: "Live protection status",
     live_intro:
       "Our AI monitors sunlight in 20 cities worldwide in real time. Here is where it is night <strong>right now</strong>:",
@@ -89,6 +92,9 @@ uv run pytest -v      # run the unit and integration tests`,
     trust_3: "Protection 0-day : votre site n'est jamais exposé",
     trust_footnote:
       "* Taux mesuré sur une planète où il fait littéralement toujours nuit quelque part.",
+    greenit_title: "Label Green IT",
+    greenit_text:
+      "Puisqu'aucun trafic n'est transmis à votre serveur, cela fait moins de bande passante, moins de traitement — et c'est donc meilleur pour la planète. L'octet le plus vert est celui qui n'est jamais envoyé.",
     live_title: "État de la protection en direct",
     live_intro:
       "Notre IA surveille en temps réel l'ensoleillement de 20 villes dans le monde. Voici où il fait nuit <strong>en ce moment</strong> :",

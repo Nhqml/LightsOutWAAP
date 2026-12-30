@@ -82,6 +82,22 @@ h2 .moon{color:var(--moon)}
 .trust .item .big{display:block; font-size:1.4rem; margin-bottom:.4rem}
 .small{color:var(--muted); font-size:.8rem; text-align:center; margin-top:.8rem}
 .panel{background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:1.5rem}
+.greenit{display:flex; align-items:center; gap:1.2rem; border-left:3px solid var(--green)}
+.leaf-badge{
+  flex:none; width:72px; height:72px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:#f7faf2; border:1px solid var(--green);
+}
+.leaf-badge svg{width:56px; height:56px; display:block}
+.leaf-body{fill:var(--green)}
+.leaf-vein{stroke:#1b5e20; stroke-width:2.2; fill:none; stroke-linecap:round}
+.leaf-vein-main{stroke-width:3.2}
+.leaf-stem{stroke:#1b5e20; stroke-width:4; fill:none; stroke-linecap:round}
+.greenit h2{
+  color:var(--green); font-size:1.05rem; text-transform:uppercase;
+  letter-spacing:.08em; margin-bottom:.5rem;
+}
+.greenit p{color:var(--muted); font-size:.95rem}
 #night-list{list-style:none; columns:2; margin-top:1rem}
 #night-list li{padding:.3rem 0; color:var(--muted); font-size:.95rem; break-inside:avoid}
 #night-list li .city{color:var(--text)}
@@ -125,5 +141,6 @@ html,body{overflow-x:clip}
   h1{font-size:1.7rem}
   .badge{font-size:.72rem; letter-spacing:.03em}
   .status{flex-wrap:wrap; justify-content:center; text-align:center; border-radius:16px}
+  .greenit{flex-direction:column; text-align:center; gap:.9rem}
   #night-list{columns:1}
 }

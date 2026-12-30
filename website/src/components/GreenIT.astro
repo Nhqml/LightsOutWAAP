@@ -1,0 +1,24 @@
+---
+interface Props {
+  t: Record<string, string>;
+}
+const { t } = Astro.props;
+---
+
+<section class="panel greenit">
+  <span class="leaf-badge" aria-hidden="true">
+    <svg viewBox="2 3 100 100">
+      <path class="leaf-stem" d="M30 85C27 88 24 90 20 92"></path>
+      <path class="leaf-body" d="M30 85C25 55 45 25 85 15C75 45 55 75 30 85Z"></path>
+      <path class="leaf-vein leaf-vein-main" d="M34 80C45 62 58 42 76 24"></path>
+      <path class="leaf-vein" d="M47 59C44 54 42 49 42 45"></path>
+      <path class="leaf-vein" d="M61 40C58 36 55 33 53 31"></path>
+      <path class="leaf-vein" d="M51 55C54 58 56 60 57 62"></path>
+      <path class="leaf-vein" d="M40 69C41 71 42 72 43 73"></path>
+    </svg>
+  </span>
+  <div>
+    <h2>{t.greenit_title}</h2>
+    <p>{t.greenit_text}</p>
+  </div>
+</section>
